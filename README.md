@@ -53,6 +53,7 @@ SmartDormLinkage/
 │   │   └── store/Store.ets       # Preferences 持久化封装
 │   └── pages/Index.ets           # 主界面（环境/设备/规则/日志 四个标签页）
 ├── entry/src/ohosTest/ets/test/  # OnDevice 单元测试
+├── recordings/                   # 运行演示录屏
 └── docs/requirements.md          # 软件需求说明书
 ```
 
@@ -101,7 +102,9 @@ OnDevice 单元测试 8 条全部通过（正常/边界/异常）：
 
 ## 八、运行录屏
 
-真实运行录屏演示完整流程：调节 Mock 环境 → 运行联动 → 观察设备状态与执行日志 → 删除规则确认 → 杀进程重启恢复 → 单元测试通过。录屏视频不放入仓库，随作业单独提交上传。
+真实运行录屏演示完整流程：调节 Mock 环境 → 运行联动 → 观察设备状态与执行日志 → 删除规则确认 → 杀进程重启恢复 → 单元测试通过。
+
+录屏文件：[smart-dorm-linkage-demo.mp4](./recordings/smart-dorm-linkage-demo.mp4)（仓库内 `recordings/` 目录）
 
 ## 九、作者
 
